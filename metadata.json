@@ -1,0 +1,6 @@
+{
+  "name": "Spider-Man Vice City 3D Swing",
+  "description": "Game 3D WebGL Web-Swinging Spider-Man di kota New York Manhattan dengan cutscene sinematik 3 Spider-Man (Peter Parker, Miles Morales, Iron Spider) berayun bersama seperti di No Way Home lengkap dengan musik orkestra dan efek suara jaring autentik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
